@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I'm Char, a computer engineering student based in India.
+I'm Charvi, a computer engineering student based in India.
 
 I like building things across web, mobile, games and hardware.
 
